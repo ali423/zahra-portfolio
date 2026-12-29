@@ -454,6 +454,10 @@ html[lang='fa'] .eyebrow {
 .hero-inner {
   position: absolute;
   inset: 0;
+  /* The display name is bounded by both width and viewport height so it can
+     never slide under the introduction copy on wide, short screens. */
+  --name-size: min(32cqw, 50svh);
+  --name-box: min(24.32cqw, 38svh);
 }
 @media (min-width: 1024px) {
   /* the portrait bleeds past the right rail to the edge of the viewport */
@@ -523,18 +527,18 @@ html[lang='fa'] .hero-heading {
 .hero-name {
   position: absolute;
   left: 2.2cqw;
-  top: 20.5%;
+  top: 21.5%;
   z-index: 1;
   font-family: var(--font-en);
   font-weight: 700;
-  font-size: 32cqw;
+  font-size: var(--name-size);
   line-height: 0.76;
   letter-spacing: -0.055em;
   color: var(--orange);
   white-space: nowrap;
   user-select: none;
   -webkit-user-select: none;
-  transform: translate3d(0, calc(var(--hp, 0) * 9vh), 0);
+  transform: translate3d(0, calc(var(--hp, 0) * 1.5vh), 0);
   will-change: transform;
 }
 .hero-name span {
@@ -545,11 +549,11 @@ html[lang='fa'] .hero-heading {
 .hero-figure {
   position: absolute;
   z-index: 2;
-  right: -1.6cqw;
+  right: 1.2cqw;
   bottom: 0;
-  width: min(53cqw, 82svh);
+  width: min(50cqw, 76svh);
   margin: 0;
-  transform: translate3d(0, calc(var(--hp, 0) * 4.5vh), 0);
+  transform: translate3d(0, calc(var(--hp, 0) * 3.5vh), 0);
   will-change: transform;
 }
 .hero-figure img {
@@ -563,7 +567,7 @@ html[lang='fa'] .hero-heading {
 .hero-copy {
   position: absolute;
   left: 3.4cqw;
-  top: 63%;
+  top: calc(21.5% + var(--name-box) + 5vh);
   z-index: 3;
   width: min(36ch, 35.5cqw);
 }
@@ -661,7 +665,7 @@ html.js .hero-figure {
 }
 html.js .hero.is-ready .hero-figure {
   opacity: 1;
-  transform: translate3d(0, calc(var(--hp, 0) * 4.5vh), 0);
+  transform: translate3d(0, calc(var(--hp, 0) * 3.5vh), 0);
 }
 html.js .hero-copy {
   opacity: 0;
@@ -741,9 +745,9 @@ html.js .hero.is-ready .hero-cue {
     right: auto;
     bottom: auto;
     align-self: flex-end;
-    width: min(90cqw, 520px);
+    width: min(88cqw, 520px);
     margin-top: auto;
-    margin-right: calc(-1 * clamp(20px, 5.5vw, 44px));
+    margin-right: 0;
     padding-top: clamp(10px, 3vw, 28px);
     transform: none;
   }

@@ -95,8 +95,8 @@ export default function Hero({ lang }: { lang: Lang }) {
           <img
             ref={imgRef}
             src="/images/models/hero-zahra.webp"
-            width={1019}
-            height={1101}
+            width={980}
+            height={1094}
             alt={lang === 'fa' ? 'زهرا گودرزی‌راد پشت میز کار، در حال کار با لپ‌تاپ' : 'Zahra Goudarzi Rad at her desk, working on a laptop'}
             fetchPriority="high"
             decoding="async"

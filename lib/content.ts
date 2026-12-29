@@ -170,8 +170,8 @@ export const projects: Project[] = [
     composition: {
       bg: '#EEE3D3', word: 'POWER', wordColor: '#2D301E',
       wordSize: 27, wordX: 2.6, wordY: 2.5, wordTracking: -0.045, aspect: '16 / 9',
-      cutout: { w: 80, x: 10, b: -5 }, photo: null,
-      mobile: { aspect: '1 / 1', wordSize: 26, wordX: 2, wordY: 23, cutout: { w: 110, x: -5, b: -3 }, photo: null },
+      cutout: { w: 74, x: 13, b: 2.5 }, photo: null,
+      mobile: { aspect: '1 / 1', wordSize: 26, wordX: 2, wordY: 26, cutout: { w: 96, x: 2, b: 2.5 }, photo: null },
     },
   },
   {
@@ -194,8 +194,8 @@ export const projects: Project[] = [
     composition: {
       bg: '#1F2519', word: 'PLANT', wordColor: '#EDE6D4',
       wordSize: 29, wordX: 2.5, wordY: 4, wordTracking: -0.04, aspect: '5 / 6',
-      cutout: { w: 82, x: 9, b: -4 }, photo: null,
-      mobile: { aspect: '4 / 5', wordSize: 29, wordX: 1.5, wordY: 5, cutout: { w: 80, x: 10, b: -2 }, photo: null },
+      cutout: { w: 78, x: 11, b: 2 }, photo: null,
+      mobile: { aspect: '4 / 5', wordSize: 29, wordX: 1.5, wordY: 5, cutout: { w: 80, x: 10, b: 2 }, photo: null },
     },
   },
   {
@@ -218,8 +218,8 @@ export const projects: Project[] = [
     composition: {
       bg: '#E2E7D8', word: 'FLOW', wordColor: '#5B6247',
       wordSize: 35, wordX: 3, wordY: 4, wordTracking: -0.05, aspect: '5 / 6',
-      cutout: { w: 98, x: 1, b: -3 }, photo: null,
-      mobile: { aspect: '4 / 5', wordSize: 35, wordX: 2.5, wordY: 5, cutout: { w: 104, x: -2, b: -2 }, photo: null },
+      cutout: { w: 94, x: 3, b: 2 }, photo: null,
+      mobile: { aspect: '5 / 6', wordSize: 35, wordX: 3, wordY: 4, cutout: { w: 94, x: 3, b: 2 }, photo: null },
     },
   },
   {
@@ -242,8 +242,8 @@ export const projects: Project[] = [
     composition: {
       bg: '#F2E6DD', word: 'FORM', wordColor: '#F6440E',
       wordSize: 33, wordX: 2.5, wordY: 2.5, wordTracking: -0.05, aspect: '5 / 4',
-      cutout: { w: 58, x: 40, b: -4 }, photo: null,
-      mobile: { aspect: '4 / 5', wordSize: 34, wordX: 1.5, wordY: 6, cutout: { w: 86, x: 13, b: -2 }, photo: null },
+      cutout: { w: 54, x: 43, b: 2 }, photo: null,
+      mobile: { aspect: '4 / 5', wordSize: 34, wordX: 1.5, wordY: 6, cutout: { w: 78, x: 19, b: 3 }, photo: null },
     },
   },
   {
@@ -266,8 +266,8 @@ export const projects: Project[] = [
     composition: {
       bg: '#E9DDCA', word: 'GRID', wordColor: '#2D301E',
       wordSize: 36, wordX: 6, wordY: 3, wordTracking: -0.05, aspect: '5 / 4',
-      cutout: { w: 78, x: 17, b: -4 }, photo: null,
-      mobile: { aspect: '4 / 5', wordSize: 36, wordX: 4, wordY: 14, cutout: { w: 104, x: -4, b: -4 }, photo: null },
+      cutout: { w: 72, x: 14, b: 2.5 }, photo: null,
+      mobile: { aspect: '4 / 5', wordSize: 36, wordX: 4, wordY: 21, cutout: { w: 98, x: 1, b: 2.5 }, photo: null },
     },
   },
   {
@@ -290,8 +290,8 @@ export const projects: Project[] = [
     composition: {
       bg: '#DDE6DF', word: 'CYCLE', wordColor: '#3C5447',
       wordSize: 28, wordX: 4, wordY: 5, wordTracking: -0.045, aspect: '4 / 5',
-      cutout: { w: 90, x: 5, b: -3 }, photo: null,
-      mobile: { aspect: '4 / 5', wordSize: 28, wordX: 4, wordY: 6, cutout: { w: 92, x: 4, b: -3 }, photo: null },
+      cutout: { w: 84, x: 8, b: 3 }, photo: null,
+      mobile: { aspect: '4 / 5', wordSize: 28, wordX: 4, wordY: 6, cutout: { w: 84, x: 8, b: 3 }, photo: null },
     },
   },
   {
@@ -313,9 +313,9 @@ export const projects: Project[] = [
     gallery: [g('stock', 1, 1280, 1280), g('stock', 2, 960, 1280), g('stock', 3, 1280, 1280), g('stock', 4, 1280, 1280)],
     composition: {
       bg: '#EBE6DD', word: 'STOCK', wordColor: '#5B6247',
-      wordSize: 28.5, wordX: 2.5, wordY: 9, wordTracking: -0.045, aspect: '4 / 5',
-      cutout: { w: 108, x: -4, b: -4 }, photo: null,
-      mobile: { aspect: '4 / 5', wordSize: 28, wordX: 2, wordY: 8, cutout: { w: 110, x: -5, b: -4 }, photo: null },
+      wordSize: 28.5, wordX: 3, wordY: 5, wordTracking: -0.045, aspect: '5 / 4',
+      cutout: { w: 70, x: 15, b: 2.5 }, photo: null,
+      mobile: { aspect: '4 / 5', wordSize: 27.5, wordX: 3, wordY: 21, cutout: { w: 90, x: 5, b: 2 }, photo: null },
     },
   },
   {
@@ -338,8 +338,8 @@ export const projects: Project[] = [
     composition: {
       bg: '#E4E9D6', word: 'VILLA', wordColor: '#55603F',
       wordSize: 30, wordX: 2, wordY: 10, wordTracking: -0.045, aspect: '4 / 5',
-      cutout: null, photo: { w: 80, x: 20, b: -4 },
-      mobile: { aspect: '4 / 5', wordSize: 30, wordX: 2, wordY: 10, cutout: null, photo: { w: 80, x: 20, b: -4 } },
+      cutout: null, photo: { w: 78, x: 18, b: 3 },
+      mobile: { aspect: '4 / 5', wordSize: 30, wordX: 2, wordY: 10, cutout: null, photo: { w: 78, x: 18, b: 3 } },
     },
   },
 ];
