@@ -133,7 +133,7 @@ export default function Portfolio({ lang }: { lang: Lang }) {
   }, []);
 
   const active = activeId ? projectById(activeId) : null;
-  const email = site.contact.email;
+  const { phone, phoneDisplay, email } = site.contact;
   const socials = [
     { key: 'instagram', href: site.contact.instagram, label: 'Instagram' },
     { key: 'telegram', href: site.contact.telegram, label: 'Telegram' },
@@ -309,11 +309,21 @@ export default function Portfolio({ lang }: { lang: Lang }) {
                 </h2>
                 <div className="contact-info" data-reveal>
                   <p className="contact-note">{t.contactNote[lang]}</p>
-                  {email ? (
-                    <a className="contact-email" href={`mailto:${email}`} dir="ltr">
-                      {email}
-                      <ArrowUpRight size={24} />
-                    </a>
+                  {phone || email ? (
+                    <div className="contact-actions">
+                      {phone && (
+                        <a className="contact-email contact-phone" href={`tel:${phone}`} dir="ltr">
+                          {phoneDisplay}
+                          <ArrowUpRight size={24} />
+                        </a>
+                      )}
+                      {email && (
+                        <a className="contact-email" href={`mailto:${email}`} dir="ltr">
+                          {email}
+                          <ArrowUpRight size={24} />
+                        </a>
+                      )}
+                    </div>
                   ) : (
                     <p className="contact-pending">{t.contactPending[lang]}</p>
                   )}

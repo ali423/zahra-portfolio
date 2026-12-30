@@ -47,11 +47,12 @@ export const site = {
   domain: 'https://zahragoudarzi.ir',
   name: c('Zahra Goudarzi Rad', 'زهرا گودرزی‌راد'),
   role: c('Scale Model Designer & Maker', 'طراح و سازندهٔ ماکت'),
-  /* Verified contact details were not supplied with the source material.
-     Add them here (email / instagram / telegram / linkedin) and the contact
-     section + footer will expose them automatically. */
+  /* Direct contact details supplied by the owner. Social profiles are optional:
+     anything left empty here is simply not rendered. */
   contact: {
-    email: '',
+    phone: '+989120748229',
+    phoneDisplay: '0912 074 8229',
+    email: 'zahrarad91@gmail.com',
     instagram: '',
     telegram: '',
     linkedin: '',
@@ -406,4 +407,17 @@ export const meta = {
     ogLocale: 'en_US',
     altLocale: 'fa_IR',
   },
+};
+
+/* Schema.org Person for rich results; keeps contact details in sync with the page. */
+export const personSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: 'Zahra Goudarzi Rad',
+  alternateName: 'زهرا گودرزی‌راد',
+  jobTitle: 'Scale Model Designer & Maker',
+  url: site.domain,
+  image: `${site.domain}/images/og-cover.jpg`,
+  email: site.contact.email,
+  telephone: site.contact.phone,
 };

@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from 'next';
 import '../globals.css';
-import { meta, site } from '@/lib/content';
+import { meta, personSchema, site } from '@/lib/content';
 
 const m = meta.fa;
 
@@ -53,6 +53,10 @@ export default function FaLayout({ children }: Readonly<{ children: React.ReactN
         <link rel="preload" href="/fonts/sahel-vf.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
         <link rel="preload" href="/images/models/hero-zahra.webp" as="image" type="image/webp" fetchPriority="high" />
         <script dangerouslySetInnerHTML={{ __html: boot }} />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
+        />
       </head>
       <body>{children}</body>
     </html>
